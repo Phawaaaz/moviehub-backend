@@ -1,0 +1,30 @@
+{
+  "name": "moviehub-backend",
+  "version": "1.0.0",
+  "description": "This is a movie watch party app",
+  "keywords": [
+    "Movie",
+    "watchparty",
+    "hub",
+    "movie",
+    "hub",
+    "movie",
+    "watch",
+    "party"
+  ],
+  "homepage": "https://github.com/Phawaaaz/moviehub-backend#readme",
+  "bugs": {
+    "url": "https://github.com/Phawaaaz/moviehub-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Phawaaaz/moviehub-backend.git"
+  },
+  "license": "ISC",
+  "author": "Akinola Fawaz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
